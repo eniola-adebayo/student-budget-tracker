@@ -42,7 +42,7 @@ How to Run
 
 Project Screenshots
 
-Screenshots of the application will be displayed here.
+Screenshots below demonstrate the program's menu, budget summary, and category spending-limit features.
 
 What I Learned
 
