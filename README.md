@@ -72,3 +72,9 @@ An aspiring software developer learning Python and building practical projects.
 ---
 
 This project represents an important step in my journey towards Computer Science and Software Engineering.
+
+### Budget Summary
+![Budget Summary](screenshots/budget-summary.png)
+
+### Category Spending Limits
+![Category Limits](screenshots/category-limits.png)
