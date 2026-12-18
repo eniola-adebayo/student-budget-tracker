@@ -77,6 +77,6 @@ This project represents an important step in my journey towards Computer Science
 
 ![Budget Summary](screenshots/Screenshot_20261216_094814_Pydroid%203.jpg)
 
-## Category Spending Limits
+## Program in Action
 
-![Category Spending Limits](screenshots/Screenshot_20261216_094823_Pydroid%203.jpg)
+![Program in Action](screenshots/Screenshot_20261216_094823_Pydroid%203.jpg)
