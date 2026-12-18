@@ -73,8 +73,10 @@ An aspiring software developer learning Python and building practical projects.
 
 This project represents an important step in my journey towards Computer Science and Software Engineering.
 
-### Budget Summary
-![Budget Summary](screenshots/budget-summary.png)
+## Budget Summary
 
-### Category Spending Limits
-![Category Limits](screenshots/category-limits.png)
+![Budget Summary](screenshots/Screenshot_20261216_094814_Pydroid%203.jpg)
+
+## Category Spending Limits
+
+![Category Spending Limits](screenshots/Screenshot_20261216_094823_Pydroid%203.jpg)
